@@ -1,5 +1,5 @@
 ### Use an appropriate version of Python
-FROM python:3.15.2-bookworm@sha256:2bf848386eab766326ae3fc2f061788ae858d7945aefce74967d4a861ebdad12 AS python
+FROM python:3.15.2-bookworm@sha256:21e1f4002b177286eb3a6d849a5c6f8d9040a865ce7ed3c8ea64eb799a86817d AS python
 ARG UV_VERSION=0.8.13
 ARG UV_LIBC=musl
 
